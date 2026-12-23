@@ -12,6 +12,20 @@
 
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/pages.css">
+
+<style>
+.hero-layout{width:100%;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(280px,.75fr);align-items:center;gap:clamp(35px,6vw,100px);position:relative;z-index:1}
+.hero-layout .hero-content{max-width:850px;min-width:0}
+.hero-portrait-wrap{position:relative;width:min(100%,410px);justify-self:center;isolation:isolate}
+.hero-portrait-frame{position:relative;width:100%;aspect-ratio:4/5;overflow:hidden;border-radius:48% 48% 22px 22px;border:1px solid rgba(255,148,31,.45);background:#101713;box-shadow:0 25px 80px rgba(0,0,0,.42)}
+.hero-portrait{display:block;width:100%;height:100%;object-fit:cover;object-position:center 38%;filter:saturate(.94)}
+.portrait-accent{position:absolute;z-index:-1;display:block;border-radius:50%;pointer-events:none}
+.portrait-accent-orange{width:115px;height:115px;top:-24px;right:-24px;border:2px solid #ff941f;opacity:.8}
+.portrait-accent-green{width:155px;height:155px;bottom:-30px;left:-35px;border:2px solid #48c77a;opacity:.65}
+@media(max-width:900px){.hero-layout{grid-template-columns:minmax(0,1fr) minmax(220px,.65fr);gap:28px}.hero-portrait-wrap{width:min(100%,320px)}}
+@media(max-width:680px){.hero{padding:55px 6% 45px}.hero-layout{grid-template-columns:1fr;gap:38px}.hero-layout .hero-content{order:1}.hero-portrait-wrap{order:0;width:min(72vw,290px)}.hero-portrait-frame{border-radius:46% 46% 18px 18px}.hero-bottom{margin-top:48px}.portrait-accent-orange{width:80px;height:80px;top:-16px;right:-16px}.portrait-accent-green{width:110px;height:110px;bottom:-20px;left:-22px}}
+</style>
+
 </head>
 
 <body>
@@ -55,7 +69,9 @@
                 ADIEL MAIRANI
             </div>
 
-            <div class="hero-content">
+            <div class="hero-layout">
+
+                <div class="hero-content">
 
                 <p class="hero-label">
                     ENGINEERING · TECHNOLOGY · SOFTWARE
@@ -90,6 +106,21 @@
                         ELECTRICAL & TELECOMMUNICATIONS
                     </span>
 
+                </div>
+
+                </div>
+
+                <div class="hero-portrait-wrap">
+                    <div class="hero-portrait-frame">
+                        <img
+                            src="assets/images/IMG_0986%20(1).JPG.jpeg"
+                            alt="Portrait of Adiel Mairani"
+                            class="hero-portrait"
+                            fetchpriority="high"
+                        >
+                    </div>
+                    <span class="portrait-accent portrait-accent-orange"></span>
+                    <span class="portrait-accent portrait-accent-green"></span>
                 </div>
 
             </div>
